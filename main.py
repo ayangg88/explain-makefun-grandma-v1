@@ -1,4 +1,8 @@
-"""Print the contest entry and write it to the required output path."""
+"""Print the contest entry and write it to the required output path.
+
+Keeping the text in one constant makes each run reproducible for the bounty
+review while the small validator catches accidental edits before output.
+"""
 
 from pathlib import Path
 
@@ -6,6 +10,7 @@ EXPLANATION = "Grandma, make.fun is like a village fair: people and their clever
 
 
 def validate_entry(entry):
+    """Reject entries that cannot be submitted as a bounded UTF-8 string."""
     if not isinstance(entry, str):
         raise TypeError("entry must be a string")
     try:

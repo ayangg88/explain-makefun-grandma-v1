@@ -5,6 +5,10 @@
 
 Some things are easier to understand with a familiar picture. Here is make.fun explained for a grandma who has never heard of it:
 
+## Why a village fair
+
+The village fair image keeps the friendly community, the creative helpers, and the public judging easy to picture.
+
 > Grandma, make.fun is like a village fair: people and their clever robot helpers build little inventions, enter them in contests, and everyone watches the judging out in the open — and the very best win real money. A bake-off, but with inventions!
 
 ## How to run
